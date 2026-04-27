@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Jason Gao</title>
+  <meta name="description" content="Technical & research projects by Jason Gao — across quant research, machine learning, full-stack web, and game development." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="nav-bar navbar navbar-expand-lg">
+    <div class="container">
+      <a class="navbar-brand" href="index.html"><span class="brand-dot"></span>Jason Gao</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-1">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
+          <li class="nav-item"><a class="nav-link" href="projects.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a class="btn-primary-grad" href="Jason_Gao_Resume_2026.docx" download>
+              <i class="fa-solid fa-arrow-down"></i> Resume
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow fade-up">Projects</span>
+      <h1 class="fade-up delay-1">Things I've built, modeled, <br /><span class="text-gradient">and shipped.</span></h1>
+      <p class="lead fade-up delay-2">
+        Work spanning quantitative research, machine learning, web, and game development. Click a category to filter.
+      </p>
+    </div>
+  </section>
+
+  <section style="padding-top: 2rem;">
+    <div class="container">
+
+      <!-- Filter Bar -->
+      <div class="project-filter fade-up">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="quant">Quant Research</button>
+        <button class="filter-btn" data-filter="ml">ML / NLP</button>
+        <button class="filter-btn" data-filter="web">Web / Full-Stack</button>
+        <button class="filter-btn" data-filter="game">Game Dev</button>
+        <button class="filter-btn" data-filter="business">Business</button>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="project-grid">
+
+        <!-- 1. SPY Market-Regime -->
+        <article class="project-card fade-up" data-category="quant ml">
+          <div class="project-thumb theme-finance"><i class="fa-solid fa-chart-area"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Quant Research</span><span class="dot"></span><span>Fordham · 2025</span>
+            </div>
+            <h3>SPY Market-Regime Prediction</h3>
+            <p class="desc">
+              Regime-prediction pipeline for SPY using a Markov chain as a feature-engineering layer feeding into a decision-tree classifier. Engineered features include log returns, rolling volatility, volume ratio, RSI, momentum, MA crossovers, and day-of-week effects. Walk-forward validation prevents look-ahead bias.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">yfinance</span>
+              <span class="project-tag">Markov Chain</span>
+              <span class="project-tag">Decision Tree</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. AlgoSports23 Kaggle -->
+        <article class="project-card fade-up delay-1" data-category="quant ml">
+          <div class="project-thumb theme-research"><i class="fa-solid fa-trophy"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Algorithmic Trading</span><span class="dot"></span><span>Kaggle · 2025</span>
+            </div>
+            <h3>AlgoSports23 — Rocketball Premier League</h3>
+            <p class="desc">
+              Four-model ensemble margin-of-victory predictor across 165 teams: Massey ratings (35%), OLS (35%), Elo (20%), and PPG differential (10%). Achieved ~78.8% directional accuracy and RMSE ~27.6 on training. Key insight: domestic and international conferences formed disconnected graphs requiring separate rating systems.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Massey</span>
+              <span class="project-tag">Elo</span>
+              <span class="project-tag">OLS</span>
+              <span class="project-tag">Ensemble</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. ATS Resume Classifier -->
+        <article class="project-card fade-up delay-2" data-category="ml">
+          <div class="project-thumb theme-ml"><i class="fa-solid fa-brain"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>NLP Classification</span><span class="dot"></span><span>Data Mining · 2025</span>
+            </div>
+            <h3>ATS Resume Classifier</h3>
+            <p class="desc">
+              Multi-class classifier on a ~2,500-resume Kaggle dataset across 24 categories using TF-IDF (1,000 features, 1–2 n-grams, sublinear TF) and Multinomial Naïve Bayes on an 80/20 split. Added cosine-similarity ranking against category prototypes for an interpretable "ATS-fit" score.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Scikit-learn</span>
+              <span class="project-tag">TF-IDF</span>
+              <span class="project-tag">Naïve Bayes</span>
+              <span class="project-tag">NLP</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. NBA Game Prediction -->
+        <article class="project-card fade-up" data-category="web ml">
+          <div class="project-thumb theme-web"><i class="fa-solid fa-basketball"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Full-Stack</span><span class="dot"></span><span>Personal · 2025</span>
+            </div>
+            <h3>NBA Game Prediction Web App</h3>
+            <p class="desc">
+              React app deployed on Vercel that wraps the Anthropic API to generate NBA game predictions with reasoning transparency. Diagnosed and patched a Next.js security vulnerability (upgraded to 15.2.6); resolved API errors caused by improper beta header usage and stale model identifiers.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Next.js</span>
+              <span class="project-tag">React</span>
+              <span class="project-tag">Anthropic API</span>
+              <span class="project-tag">Vercel</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. UPenn UE5 Game -->
+        <article class="project-card fade-up delay-1" data-category="game ml">
+          <div class="project-thumb theme-game"><i class="fa-solid fa-gamepad"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Research Collaboration</span><span class="dot"></span><span>UPenn · 2025</span>
+            </div>
+            <h3>UPenn UE5 Game Development</h3>
+            <p class="desc">
+              Collaborating with UPenn Medical and Computer Science faculty on an AI-enabled iOS app that converts real-time user movement into in-game actions. Built a full-body motion tracker in Python and designed a physics-based black-hole simulation in the UE5 material editor using custom shader logic.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Unreal Engine 5</span>
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Motion Tracking</span>
+              <span class="project-tag">Shaders</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. ChiroCatcher -->
+        <article class="project-card fade-up delay-2" data-category="ml business">
+          <div class="project-thumb theme-research"><i class="fa-solid fa-x-ray"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Conrad Challenge</span><span class="dot"></span><span>Team Lead · 2020–2021</span>
+            </div>
+            <h3>ChiroCatcher — Musculoskeletal Health Platform</h3>
+            <p class="desc">
+              Led a five-person team to build a platform educating users on musculoskeletal imbalances. Trained a CNN via the Google Image Recognition API on patient X-ray data, classifying images using the Maggs leg-length test. Mentored by Dr. Tim Maggs. Won the Conrad Challenge Innovator Award & Scholarship.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">CNN</span>
+              <span class="project-tag">Image Recognition</span>
+              <span class="project-tag">Healthcare</span>
+              <span class="project-tag">Team Lead</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Out of Control Game -->
+        <article class="project-card fade-up" data-category="game">
+          <div class="project-thumb theme-game"><i class="fa-solid fa-ghost"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>2D Platformer</span><span class="dot"></span><span>RPI Mentored · 2021</span>
+            </div>
+            <h3>Out of Control — 2D Platformer</h3>
+            <p class="desc">
+              Multi-level Unity game focused on mental-health advocacy, mentored by an RPI professor. Implemented enemy AI, player movement, and animations; led storyline brainstorming and conducted market surveys. Co-led the coding team — managed scheduling and tracked progress.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">C#</span>
+              <span class="project-tag">Unity 2D</span>
+              <span class="project-tag">Game AI</span>
+              <span class="project-tag">Team Lead</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8. Gabelli Consulting Cup -->
+        <article class="project-card fade-up delay-1" data-category="business">
+          <div class="project-thumb theme-finance"><i class="fa-solid fa-tractor"></i></div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span>Consulting Competition</span><span class="dot"></span><span>Fordham · Fall 2023</span>
+            </div>
+            <h3>Gabelli Consulting Cup — Deere & Co.</h3>
+            <p class="desc">
+              Competed against 100+ teams designing a "John Deere Farm Mechanic Repair Certification" program to address the firm's repair-pipeline bottleneck. Delivered financial projections and a go-to-market plan. Co-presented and recorded the consulting pitch to industry panelists.
+            </p>
+            <div class="project-tags">
+              <span class="project-tag">Strategy</span>
+              <span class="project-tag">Financial Projections</span>
+              <span class="project-tag">GTM</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <span class="eyebrow fade-up">Want to dig in?</span>
+          <h2 class="fade-up delay-1">Happy to walk through any of these in detail.</h2>
+          <p class="fade-up delay-2 mb-0" style="max-width:600px;">
+            Each project has trade-offs and decisions worth discussing — modeling choices, validation strategies, what I'd build differently. Send me a note and I'll share more.
+          </p>
+        </div>
+        <div class="col-lg-4 text-lg-end">
+          <a href="contact.html" class="btn-primary-grad fade-up delay-2">
+            Contact Me <i class="fa-solid fa-paper-plane"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <a class="footer-brand" href="index.html"><span class="brand-dot" style="display:inline-block;width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#6366f1,#ec4899);margin-right:8px;vertical-align:middle;"></span>Jason Gao</a>
+          <p class="footer-tagline">Finance and CS student at Fordham. Currently studying markets, building with code, and captaining club volleyball.</p>
+          <div class="social-row">
+            <a href="https://linkedin.com/in/jasonpgao" class="social-link" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="mailto:jasonpgao2004@gmail.com" class="social-link" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="tel:+15187649088" class="social-link" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          </div>
+        </div>
+        <div class="col-md-4 col-lg-3">
+          <h4 class="footer-heading">Site</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4 col-lg-4">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links">
+            <li><a href="mailto:jasonpgao2004@gmail.com">jasonpgao2004@gmail.com</a></li>
+            <li><a href="tel:+15187649088">(518) 764-9088</a></li>
+            <li><a href="https://linkedin.com/in/jasonpgao" target="_blank" rel="noopener">linkedin.com/in/jasonpgao</a></li>
+            <li>Bronx, NY</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="current-year">2026</span> Jason Gao. Built with HTML, CSS, jQuery & Bootstrap.</span>
+        <a href="Jason_Gao_Resume_2026.docx" download style="color:var(--text-secondary);">
+          <i class="fa-solid fa-arrow-down"></i> Download Resume
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
